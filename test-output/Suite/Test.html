@@ -1,0 +1,185 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>21/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Thu Jun 11 15:34:20 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>11 seconds (11959 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='carts.GetAllCartsTest.getAllCarts()'><b>getAllCarts</b><br>Test class: carts.GetAllCartsTest</td>
+<td></td>
+<td>2</td>
+<td>carts.GetAllCartsTest@c730b35</td></tr>
+<tr>
+<td title='products.CreateProductTest.createProduct()'><b>createProduct</b><br>Test class: products.CreateProductTest</td>
+<td></td>
+<td>0</td>
+<td>products.CreateProductTest@4c12331b</td></tr>
+<tr>
+<td title='products.UpdateProductTest.updateProduct()'><b>updateProduct</b><br>Test class: products.UpdateProductTest</td>
+<td></td>
+<td>0</td>
+<td>products.UpdateProductTest@702657cc</td></tr>
+<tr>
+<td title='carts.DeleteCartTest.deleteCart()'><b>deleteCart</b><br>Test class: carts.DeleteCartTest</td>
+<td></td>
+<td>0</td>
+<td>carts.DeleteCartTest@327514f</td></tr>
+<tr>
+<td title='users.UserNegativeTests.invalidStringId()'><b>invalidStringId</b><br>Test class: users.UserNegativeTests</td>
+<td></td>
+<td>0</td>
+<td>users.UserNegativeTests@54d9d12d</td></tr>
+<tr>
+<td title='users.UserNegativeTests.invalidUserId()'><b>invalidUserId</b><br>Test class: users.UserNegativeTests</td>
+<td></td>
+<td>0</td>
+<td>users.UserNegativeTests@54d9d12d</td></tr>
+<tr>
+<td title='products.ProductNegativeTests.invalidProductId()'><b>invalidProductId</b><br>Test class: products.ProductNegativeTests</td>
+<td></td>
+<td>0</td>
+<td>products.ProductNegativeTests@34e9fd99</td></tr>
+<tr>
+<td title='users.DeleteUserTest.deleteUser()'><b>deleteUser</b><br>Test class: users.DeleteUserTest</td>
+<td></td>
+<td>0</td>
+<td>users.DeleteUserTest@40a4337a</td></tr>
+<tr>
+<td title='products.ProductNegativeTests.invalidStringId()'><b>invalidStringId</b><br>Test class: products.ProductNegativeTests</td>
+<td></td>
+<td>0</td>
+<td>products.ProductNegativeTests@34e9fd99</td></tr>
+<tr>
+<td title='carts.UpdateCartTest.updateCart()'><b>updateCart</b><br>Test class: carts.UpdateCartTest</td>
+<td></td>
+<td>0</td>
+<td>carts.UpdateCartTest@38425407</td></tr>
+<tr>
+<td title='products.GetSingleProductTest.getSingleProduct()'><b>getSingleProduct</b><br>Test class: products.GetSingleProductTest</td>
+<td></td>
+<td>0</td>
+<td>products.GetSingleProductTest@5b12b668</td></tr>
+<tr>
+<td title='carts.CreateCartTest.createCart()'><b>createCart</b><br>Test class: carts.CreateCartTest</td>
+<td></td>
+<td>0</td>
+<td>carts.CreateCartTest@2d1ef81a</td></tr>
+<tr>
+<td title='users.GetAllUsersTest.getAllUsers()'><b>getAllUsers</b><br>Test class: users.GetAllUsersTest</td>
+<td></td>
+<td>0</td>
+<td>users.GetAllUsersTest@43bc63a3</td></tr>
+<tr>
+<td title='carts.CartNegativeTests.invalidCartId()'><b>invalidCartId</b><br>Test class: carts.CartNegativeTests</td>
+<td></td>
+<td>0</td>
+<td>carts.CartNegativeTests@1165b38</td></tr>
+<tr>
+<td title='carts.GetSingleCartTest.getSingleCart()'><b>getSingleCart</b><br>Test class: carts.GetSingleCartTest</td>
+<td></td>
+<td>0</td>
+<td>carts.GetSingleCartTest@7586beff</td></tr>
+<tr>
+<td title='products.DeleteProductTest.deleteProduct()'><b>deleteProduct</b><br>Test class: products.DeleteProductTest</td>
+<td></td>
+<td>0</td>
+<td>products.DeleteProductTest@6025e1b6</td></tr>
+<tr>
+<td title='users.CreateUserTest.createUser()'><b>createUser</b><br>Test class: users.CreateUserTest</td>
+<td></td>
+<td>0</td>
+<td>users.CreateUserTest@22ff4249</td></tr>
+<tr>
+<td title='users.UpdateUserTest.updateUser()'><b>updateUser</b><br>Test class: users.UpdateUserTest</td>
+<td></td>
+<td>0</td>
+<td>users.UpdateUserTest@4c402120</td></tr>
+<tr>
+<td title='products.GetAllProductsTest.getAllProducts()'><b>getAllProducts</b><br>Test class: products.GetAllProductsTest</td>
+<td></td>
+<td>0</td>
+<td>products.GetAllProductsTest@3c41ed1d</td></tr>
+<tr>
+<td title='users.GetSingleUserTest.getSingleUser()'><b>getSingleUser</b><br>Test class: users.GetSingleUserTest</td>
+<td></td>
+<td>0</td>
+<td>users.GetSingleUserTest@6a6cb05c</td></tr>
+<tr>
+<td title='carts.CartNegativeTests.invalidStringId()'><b>invalidStringId</b><br>Test class: carts.CartNegativeTests</td>
+<td></td>
+<td>0</td>
+<td>carts.CartNegativeTests@1165b38</td></tr>
+</table><p>
+</body>
+</html>

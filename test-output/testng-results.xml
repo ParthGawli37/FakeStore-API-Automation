@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="21" passed="21" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-11T15:34:20 IST" name="Suite" finished-at="2026-06-11T15:34:32 IST" duration-ms="11959">
+    <groups>
+    </groups>
+    <test started-at="2026-06-11T15:34:20 IST" name="Test" finished-at="2026-06-11T15:34:32 IST" duration-ms="11959">
+      <class name="users.DeleteUserTest">
+        <test-method signature="deleteUser()[pri:0, instance:users.DeleteUserTest@40a4337a]" started-at="2026-06-11T15:34:27 IST" name="deleteUser" finished-at="2026-06-11T15:34:27 IST" duration-ms="530" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteUser -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:users.DeleteUserTest@40a4337a]" started-at="2026-06-11T15:34:27 IST" name="setup" finished-at="2026-06-11T15:34:27 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+      </class> <!-- users.DeleteUserTest -->
+      <class name="products.CreateProductTest">
+        <test-method signature="createProduct()[pri:0, instance:products.CreateProductTest@4c12331b]" started-at="2026-06-11T15:34:31 IST" name="createProduct" finished-at="2026-06-11T15:34:31 IST" duration-ms="455" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createProduct -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:products.CreateProductTest@4c12331b]" started-at="2026-06-11T15:34:31 IST" name="setup" finished-at="2026-06-11T15:34:31 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+      </class> <!-- products.CreateProductTest -->
+      <class name="products.GetSingleProductTest">
+        <test-method signature="getSingleProduct()[pri:0, instance:products.GetSingleProductTest@5b12b668]" started-at="2026-06-11T15:34:29 IST" name="getSingleProduct" finished-at="2026-06-11T15:34:30 IST" duration-ms="415" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getSingleProduct -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:products.GetSingleProductTest@5b12b668]" started-at="2026-06-11T15:34:29 IST" name="setup" finished-at="2026-06-11T15:34:29 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+      </class> <!-- products.GetSingleProductTest -->
+      <class name="users.GetSingleUserTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:users.GetSingleUserTest@6a6cb05c]" started-at="2026-06-11T15:34:26 IST" name="setup" finished-at="2026-06-11T15:34:26 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="getSingleUser()[pri:0, instance:users.GetSingleUserTest@6a6cb05c]" started-at="2026-06-11T15:34:26 IST" name="getSingleUser" finished-at="2026-06-11T15:34:27 IST" duration-ms="618" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getSingleUser -->
+      </class> <!-- users.GetSingleUserTest -->
+      <class name="products.UpdateProductTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:products.UpdateProductTest@702657cc]" started-at="2026-06-11T15:34:26 IST" name="setup" finished-at="2026-06-11T15:34:26 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="updateProduct()[pri:0, instance:products.UpdateProductTest@702657cc]" started-at="2026-06-11T15:34:26 IST" name="updateProduct" finished-at="2026-06-11T15:34:26 IST" duration-ms="410" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateProduct -->
+      </class> <!-- products.UpdateProductTest -->
+      <class name="users.UpdateUserTest">
+        <test-method signature="updateUser()[pri:0, instance:users.UpdateUserTest@4c402120]" started-at="2026-06-11T15:34:29 IST" name="updateUser" finished-at="2026-06-11T15:34:29 IST" duration-ms="428" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateUser -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:users.UpdateUserTest@4c402120]" started-at="2026-06-11T15:34:29 IST" name="setup" finished-at="2026-06-11T15:34:29 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+      </class> <!-- users.UpdateUserTest -->
+      <class name="carts.CreateCartTest">
+        <test-method signature="createCart()[pri:0, instance:carts.CreateCartTest@2d1ef81a]" started-at="2026-06-11T15:34:28 IST" name="createCart" finished-at="2026-06-11T15:34:29 IST" duration-ms="435" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createCart -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:carts.CreateCartTest@2d1ef81a]" started-at="2026-06-11T15:34:28 IST" name="setup" finished-at="2026-06-11T15:34:28 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+      </class> <!-- carts.CreateCartTest -->
+      <class name="carts.UpdateCartTest">
+        <test-method signature="updateCart()[pri:0, instance:carts.UpdateCartTest@38425407]" started-at="2026-06-11T15:34:25 IST" name="updateCart" finished-at="2026-06-11T15:34:25 IST" duration-ms="417" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateCart -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:carts.UpdateCartTest@38425407]" started-at="2026-06-11T15:34:25 IST" name="setup" finished-at="2026-06-11T15:34:25 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+      </class> <!-- carts.UpdateCartTest -->
+      <class name="carts.CartNegativeTests">
+        <test-method signature="invalidCartId()[pri:0, instance:carts.CartNegativeTests@1165b38]" started-at="2026-06-11T15:34:30 IST" name="invalidCartId" finished-at="2026-06-11T15:34:30 IST" duration-ms="486" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidCartId -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:carts.CartNegativeTests@1165b38]" started-at="2026-06-11T15:34:30 IST" name="setup" finished-at="2026-06-11T15:34:30 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="invalidStringId()[pri:0, instance:carts.CartNegativeTests@1165b38]" started-at="2026-06-11T15:34:30 IST" name="invalidStringId" finished-at="2026-06-11T15:34:31 IST" duration-ms="399" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidStringId -->
+      </class> <!-- carts.CartNegativeTests -->
+      <class name="carts.DeleteCartTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:carts.DeleteCartTest@327514f]" started-at="2026-06-11T15:34:29 IST" name="setup" finished-at="2026-06-11T15:34:29 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="deleteCart()[pri:0, instance:carts.DeleteCartTest@327514f]" started-at="2026-06-11T15:34:29 IST" name="deleteCart" finished-at="2026-06-11T15:34:29 IST" duration-ms="501" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteCart -->
+      </class> <!-- carts.DeleteCartTest -->
+      <class name="carts.GetAllCartsTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:carts.GetAllCartsTest@c730b35]" started-at="2026-06-11T15:34:20 IST" name="setup" finished-at="2026-06-11T15:34:20 IST" duration-ms="346" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="getAllCarts()[pri:0, instance:carts.GetAllCartsTest@c730b35]" started-at="2026-06-11T15:34:20 IST" name="getAllCarts" finished-at="2026-06-11T15:34:22 IST" duration-ms="2239" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getAllCarts -->
+      </class> <!-- carts.GetAllCartsTest -->
+      <class name="carts.GetSingleCartTest">
+        <test-method signature="getSingleCart()[pri:0, instance:carts.GetSingleCartTest@7586beff]" started-at="2026-06-11T15:34:31 IST" name="getSingleCart" finished-at="2026-06-11T15:34:32 IST" duration-ms="521" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getSingleCart -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:carts.GetSingleCartTest@7586beff]" started-at="2026-06-11T15:34:31 IST" name="setup" finished-at="2026-06-11T15:34:31 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+      </class> <!-- carts.GetSingleCartTest -->
+      <class name="users.UserNegativeTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:users.UserNegativeTests@54d9d12d]" started-at="2026-06-11T15:34:24 IST" name="setup" finished-at="2026-06-11T15:34:24 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="invalidStringId()[pri:0, instance:users.UserNegativeTests@54d9d12d]" started-at="2026-06-11T15:34:24 IST" name="invalidStringId" finished-at="2026-06-11T15:34:24 IST" duration-ms="388" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidStringId -->
+        <test-method signature="invalidUserId()[pri:0, instance:users.UserNegativeTests@54d9d12d]" started-at="2026-06-11T15:34:24 IST" name="invalidUserId" finished-at="2026-06-11T15:34:25 IST" duration-ms="493" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidUserId -->
+      </class> <!-- users.UserNegativeTests -->
+      <class name="products.GetAllProductsTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:products.GetAllProductsTest@3c41ed1d]" started-at="2026-06-11T15:34:23 IST" name="setup" finished-at="2026-06-11T15:34:23 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="getAllProducts()[pri:0, instance:products.GetAllProductsTest@3c41ed1d]" started-at="2026-06-11T15:34:23 IST" name="getAllProducts" finished-at="2026-06-11T15:34:24 IST" duration-ms="421" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getAllProducts -->
+      </class> <!-- products.GetAllProductsTest -->
+      <class name="users.CreateUserTest">
+        <test-method signature="createUser()[pri:0, instance:users.CreateUserTest@22ff4249]" started-at="2026-06-11T15:34:27 IST" name="createUser" finished-at="2026-06-11T15:34:28 IST" duration-ms="603" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createUser -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:users.CreateUserTest@22ff4249]" started-at="2026-06-11T15:34:27 IST" name="setup" finished-at="2026-06-11T15:34:27 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+      </class> <!-- users.CreateUserTest -->
+      <class name="users.GetAllUsersTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:users.GetAllUsersTest@43bc63a3]" started-at="2026-06-11T15:34:25 IST" name="setup" finished-at="2026-06-11T15:34:25 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="getAllUsers()[pri:0, instance:users.GetAllUsersTest@43bc63a3]" started-at="2026-06-11T15:34:25 IST" name="getAllUsers" finished-at="2026-06-11T15:34:26 IST" duration-ms="508" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getAllUsers -->
+      </class> <!-- users.GetAllUsersTest -->
+      <class name="products.ProductNegativeTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:products.ProductNegativeTests@34e9fd99]" started-at="2026-06-11T15:34:22 IST" name="setup" finished-at="2026-06-11T15:34:22 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="invalidProductId()[pri:0, instance:products.ProductNegativeTests@34e9fd99]" started-at="2026-06-11T15:34:22 IST" name="invalidProductId" finished-at="2026-06-11T15:34:23 IST" duration-ms="402" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidProductId -->
+        <test-method signature="invalidStringId()[pri:0, instance:products.ProductNegativeTests@34e9fd99]" started-at="2026-06-11T15:34:23 IST" name="invalidStringId" finished-at="2026-06-11T15:34:23 IST" duration-ms="473" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidStringId -->
+      </class> <!-- products.ProductNegativeTests -->
+      <class name="products.DeleteProductTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:products.DeleteProductTest@6025e1b6]" started-at="2026-06-11T15:34:27 IST" name="setup" finished-at="2026-06-11T15:34:27 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="deleteProduct()[pri:0, instance:products.DeleteProductTest@6025e1b6]" started-at="2026-06-11T15:34:27 IST" name="deleteProduct" finished-at="2026-06-11T15:34:27 IST" duration-ms="396" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteProduct -->
+      </class> <!-- products.DeleteProductTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
