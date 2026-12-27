@@ -144,25 +144,19 @@ FakeStore-API-Automation
 ### Status Code Validation
 
 ```java
-response.then().statusCode(200);
+Assert.assertEquals(response.getStatusCode(), 200);
 ```
 
 ### Response Body Validation
 
 ```java
-body("id", equalTo(1));
+Assert.assertNotNull(response.jsonPath().get("id"));
 ```
 
 ### Response Time Validation
 
 ```java
-response.time();
-```
-
-### Header Validation
-
-```java
-response.getHeader("Content-Type");
+Assert.assertTrue(response.getTime() < 5000);
 ```
 
 ### CRUD Validation
@@ -172,21 +166,28 @@ response.getHeader("Content-Type");
 - Update Resource
 - Delete Resource
 
+### Negative Scenarios
+
+Ids that do not exist (`999999`) or are not numbers (`abc`). FakeStore answers these in different ways, so the tests
+accept more than one status code.
+
 ---
 
 # 🚀 Execution
 
-## Run Complete API Suite
+You need a JDK (17 or newer), [Maven](https://maven.apache.org/install.html) and an internet connection.
 
 ```bash
+git clone https://github.com/ParthGawli37/FakeStore-API-Automation.git
+cd FakeStore-API-Automation
 mvn clean test
 ```
 
-## Run Through TestNG
+This runs all 21 tests. The report is `target/surefire-reports/index.html`.
 
-```bash
-mvn test
-```
+In Eclipse, right-click `testng.xml` and choose **Run As > TestNG Suite** to run the same tests.
+
+FakeStore only pretends to save changes, so the tests don't alter anything.
 
 ---
 
@@ -200,7 +201,7 @@ mvn test
 
 ### Total Test Classes
 
-18+
+18, with 21 tests
 
 ### API Modules Covered
 
